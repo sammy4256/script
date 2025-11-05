@@ -1,0 +1,2 @@
+# script
+about java script
